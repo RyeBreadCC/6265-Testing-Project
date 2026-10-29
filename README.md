@@ -20,7 +20,9 @@ Everyone must run these intial commands to configure their local environment:
 If `npm install` throws a red Execution Policy error, open PowerShell as Administrator and run `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`, then restart your IDE/terminal.
 
 
-Original README from Bryan Jennings Below:
+
+
+## Original README from Bryan Jennings Below:
 
 https://react-duolingo-clone.vercel.app/ 
 
