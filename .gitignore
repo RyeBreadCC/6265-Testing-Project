@@ -40,3 +40,7 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# Cypress outputs
+cypress/videos/
+cypress/screenshots/
