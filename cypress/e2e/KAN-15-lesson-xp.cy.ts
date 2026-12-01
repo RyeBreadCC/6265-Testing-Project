@@ -15,12 +15,22 @@ describe('KAN-15: XP on lesson completion and quit', () => {
     // the same in-memory Zustand store is preserved throughout the test.
     // Scroll to the lesson tile BEFORE opening its tooltip. The app closes
     // tooltips on window scroll, so avoid Cypress auto-scrolling on the link.
-    cy.contains('button', 'Show lesson').first().scrollIntoView();
-    cy.contains('button', 'Show lesson').first().click();
-    cy.contains('a', 'Start +10 XP')
-      .should('be.visible')
-      .and('have.attr', 'href', '/lesson')
-      .click({ scrollBehavior: false });
+	// Scroll window to the very top so the first lesson button sits naturally
+	// below the 58px fixed header, and let scroll events settle.
+	cy.scrollTo('top');
+	cy.wait(100);
+	
+	cy.contains('button', 'Show lesson')
+	  .first()
+	  .should('be.visible')
+	  .click({ scrollBehavior: false });
+	
+	// Target the visible tooltip link opened above
+	cy.contains('a', 'Start +10 XP')
+	  .filter(':visible')
+	  .should('have.attr', 'href', '/lesson')
+	  .click({ scrollBehavior: false });
+	
     cy.location('pathname', { timeout: 10000 }).should('eq', '/lesson');
   };
 
