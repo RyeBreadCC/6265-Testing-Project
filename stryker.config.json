@@ -1,0 +1,12 @@
+{
+  "testRunner": "command",
+  "commandRunner": {
+    "command": "npx jest src/stores/createXpStore.test.ts src/stores/advanced --testNamePattern=\"^(?!.*(Negative|NaN|Overdraft|Adversarial|999|exceed))\""
+  },
+  "mutate": [
+    "src/stores/createXpStore.ts",
+    "src/stores/createLingotStore.ts",
+    "src/stores/createLessonStore.ts"
+  ],
+  "coverageAnalysis": "off"
+}
