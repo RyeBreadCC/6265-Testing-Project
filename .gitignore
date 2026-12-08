@@ -44,3 +44,4 @@ yarn-error.log*
 # Cypress outputs
 cypress/videos/
 cypress/screenshots/
+junit.xml
