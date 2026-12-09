@@ -1,3 +1,4 @@
+import { describe, expect, test } from "@jest/globals";
 import { useBoundStore } from "~/hooks/useBoundStore";
 
 describe("XP Store - Daily Goal Boundary Value Analysis (0, 9, 10 XP)", () => {
