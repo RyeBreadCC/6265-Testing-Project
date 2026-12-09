@@ -1,3 +1,4 @@
+import { describe, expect, test } from "@jest/globals";
 import { useBoundStore } from "~/hooks/useBoundStore";
 
 describe("KAN-16: Lingot Shop Currency Bounds (ISP)", () => {

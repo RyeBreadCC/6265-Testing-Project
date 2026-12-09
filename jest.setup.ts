@@ -1,7 +1,7 @@
 import "@testing-library/jest-dom";
 import { beforeEach } from "@jest/globals";
-import { useBoundStore } from "src/hooks/useBoundStore";
-import languages from "src/utils/languages";
+import { useBoundStore } from "./src/hooks/useBoundStore";
+import languages from "./src/utils/languages";
 
 beforeEach(() => {
   useBoundStore.setState({
